@@ -4040,12 +4040,14 @@ textarea:focus {
   color: var(--color-texts);
   font-size: 1.05rem;
   font-weight: 600;
+  text-shadow: 0 0 8px rgba(217, 119, 87, 0.55), 0 0 18px rgba(217, 119, 87, 0.35);
   transition: color 0.4s ease;
 }
 .skill-claude .skill-claude-name em {
   font-style: normal;
   font-weight: 400;
   color: #d97757;
+  text-shadow: 0 0 8px rgba(217, 119, 87, 0.8), 0 0 18px rgba(217, 119, 87, 0.5);
 }
 .skill-claude .skill-claude-arrow {
   color: #d97757;
